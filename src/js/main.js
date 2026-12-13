@@ -636,6 +636,10 @@ function initRotatingQuotes() {
         {
             text: "A good name is more desirable than great riches; to be esteemed is better than silver or gold.",
             author: "Proverbs 22:1 (NIV)"
+        },
+        {
+            text: "Be at war with your vices, at peace with your neighbors, and let every New Year find you a better man.",
+            author: "Benjamin Franklin"
         }
     ];
 
