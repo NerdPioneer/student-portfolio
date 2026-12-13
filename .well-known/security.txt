@@ -1,0 +1,6 @@
+Contact: https://github.com/NerdPioneer
+Contact: https://www.linkedin.com/in/ezekielobeisun/
+Expires: 2027-12-13T06:00:00.000Z
+Preferred-Languages: en
+Canonical: https://1percentnerd.com/.well-known/security.txt
+Policy: https://1percentnerd.com/privacy.html

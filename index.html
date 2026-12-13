@@ -44,9 +44,10 @@
     <meta name="application-name" content="NerdPioneer Portfolio">
     <meta name="robots" content="index, follow">
 
-    <!-- Security headers (also configure HTTP→HTTPS redirect + HSTS at the host) -->
-    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <!-- Security policies (GitHub Pages cannot set most HTTP response headers; meta CSP + Permissions-Policy are the in-page levers. DNS SPF/DMARC + HSTS are documented in SECURITY.md.) -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'unsafe-inline' https://cloud.umami.is; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https://ghchart.rshah.org; connect-src 'self' https://cloud.umami.is https://gateway.umami.is; form-action 'none'; upgrade-insecure-requests">
     <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()">
 
     <!-- Canonical — primary public host is 1percentnerd.com (GitHub Pages CNAME) -->
     <link rel="canonical" href="https://1percentnerd.com/">
@@ -160,9 +161,7 @@
       "address": {
         "@type": "PostalAddress",
         "addressCountry": "US"
-      },
-      "nationality": "American",
-      "gender": "Male"
+      }
     }
     </script>
     
@@ -4105,7 +4104,7 @@
     <!-- Footer -->
     <footer class="footer site-footer" role="contentinfo">
         <div class="sw-wrap">
-            <p>&copy; <span id="copyright-year">2026</span> NerdPioneer (Ezekiel A. Obeisun Jr) All rights reserved.</p>
+            <p>&copy; <span id="copyright-year">2026</span> NerdPioneer (Ezekiel A. Obeisun Jr) All rights reserved. · <a href="./privacy.html">Privacy</a></p>
             <script>document.getElementById('copyright-year').textContent=new Date().getFullYear();</script>
         </div>
     </footer>

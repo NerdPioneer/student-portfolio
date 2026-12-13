@@ -15,11 +15,9 @@ function trackEvent(eventName, eventData = {}) {
 
 // Track page views and user interactions
 function initAnalytics() {
-    // Track page load
+    // Track page load (path only — Umami already handles privacy-preserving defaults)
     trackEvent('page_view', {
-        page: window.location.pathname,
-        referrer: document.referrer,
-        user_agent: navigator.userAgent
+        page: window.location.pathname
     });
     
     // Track navigation clicks

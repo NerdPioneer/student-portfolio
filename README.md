@@ -53,7 +53,11 @@ public/images/      # Images and graphics
 
 ## Analytics
 
-Uses [Umami](https://umami.is) for privacy-first analytics (no personal data collection—just basic traffic metrics).
+Uses [Umami](https://umami.is) for privacy-first analytics (aggregate traffic metrics; no ads, no sale of personal data). See [privacy.html](./privacy.html) for visitor-facing details.
+
+## Security
+
+Browser CSP / Permissions-Policy live in `index.html`. DNS records you still need to set (SPF, DMARC, optional CAA) are listed in [SECURITY.md](./SECURITY.md).
 
 ## Deployment
 

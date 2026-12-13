@@ -26,7 +26,7 @@
     "type": "git",
     "url": "https://github.com/NerdPioneer/Student-Portfolio.git"
   },
-  "homepage": "https://www.nerdpioneer.com",
+  "homepage": "https://1percentnerd.com",
   "devDependencies": {
     "@tailwindcss/forms": "^0.5.7",
     "@tailwindcss/typography": "^0.5.10",

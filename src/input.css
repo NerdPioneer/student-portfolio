@@ -1393,6 +1393,16 @@ section[id] {
     }
   }
   
+  .footer a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  .footer a:hover {
+    color: var(--accent-gold, #C4A35A);
+  }
+
   /* Mobile Footer */
   @media (max-width: 768px) {
     .footer {
