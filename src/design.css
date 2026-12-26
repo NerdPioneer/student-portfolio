@@ -163,9 +163,25 @@ body.bg-gray-50 {
 }
 
 .hero-appeal-badge {
-  color: var(--mute) !important;
-  font-size: clamp(1.05rem, 1.6vw, 1.35rem) !important;
-  font-weight: 400 !important;
+  color: var(--navy) !important;
+  font-family: Montserrat, "Segoe UI", sans-serif !important;
+  font-style: normal !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em !important;
+  font-size: clamp(1.02rem, 1.35vw, 1.28rem) !important;
+}
+
+@media (max-width: 1023px) {
+  .hero-appeal-badge {
+    font-size: clamp(0.88rem, 3.55vw, 1.05rem) !important;
+    letter-spacing: 0 !important;
+  }
+}
+
+@media (max-width: 359px) {
+  .hero-appeal-badge {
+    font-size: 0.78rem !important;
+  }
 }
 
 .hero-cta {
