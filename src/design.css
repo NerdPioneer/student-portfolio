@@ -1,0 +1,608 @@
+/* Navy and gold design system.
+   Loaded after the page styles so the portfolio keeps its palette
+   while the surfaces, type, and section rhythm read more quietly. */
+
+:root {
+  --navy: #0B1F3A;
+  --navy-deep: #081628;
+  --navy-card: #102744;
+  --gold: #C4A35A;
+  --gold-ink: #6F5628;
+  --cream: #F5E6B8;
+  --paper: #F7F4EF;
+  --paper-card: #FFFcf8;
+  --ink: #0B1F3A;
+  --mute: #5B6B7C;
+  --line: rgba(11, 31, 58, 0.12);
+  --line-strong: rgba(11, 31, 58, 0.2);
+}
+
+html,
+body {
+  background: var(--paper) !important;
+  color: var(--ink);
+}
+
+body.bg-gray-50 {
+  background: var(--paper) !important;
+}
+
+/* Navigation */
+.desktop-nav {
+  background: rgba(11, 31, 58, 0.97) !important;
+  border-bottom: 1px solid rgba(196, 163, 90, 0.28);
+  box-shadow: none;
+}
+
+.nav-brand-link {
+  width: auto !important;
+  height: auto !important;
+  min-height: 44px;
+  padding: 0.2rem 0.15rem 0.2rem 0.1rem;
+  gap: 0.7rem;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  justify-content: flex-start !important;
+}
+
+.nav-monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: 999px;
+  border: 1px solid rgba(196, 163, 90, 0.75);
+  color: var(--cream);
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.nav-wordmark {
+  color: #fff;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.nav-brand-link:hover .nav-wordmark {
+  color: var(--cream);
+}
+
+.desktop-nav .nav-link {
+  font-size: 0.92rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  color: rgba(255, 255, 255, 0.78) !important;
+  padding: 0.45rem 0.7rem !important;
+}
+
+.desktop-nav .nav-link:hover,
+.desktop-nav .nav-link.active {
+  color: #fff !important;
+  background: transparent !important;
+}
+
+.desktop-nav .nav-link::after {
+  background: var(--gold);
+}
+
+.desktop-nav .nav-menu .nav-link {
+  font-size: 1rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.nav-cta {
+  font-size: 0.88rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  border-radius: 999px !important;
+  padding: 0.45rem 0.95rem !important;
+  color: var(--cream) !important;
+}
+
+.nav-cta.nav-cta--mobile {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  font-size: 0.95rem !important;
+  background: var(--gold) !important;
+  border-color: var(--gold) !important;
+  color: var(--navy) !important;
+}
+
+.nav-cta.nav-cta--mobile:hover {
+  background: var(--cream) !important;
+  border-color: var(--cream) !important;
+  color: var(--navy) !important;
+}
+
+@media (max-width: 420px) {
+  .nav-wordmark {
+    font-size: 0.95rem;
+  }
+}
+
+/* Hero */
+.hero {
+  background: var(--paper) !important;
+  padding-bottom: 2.5rem;
+}
+
+.hero .floating-icons {
+  display: none !important;
+}
+
+.hero-gold-rule {
+  width: 48px !important;
+  height: 2px !important;
+  background: var(--gold) !important;
+}
+
+.hero-kicker {
+  color: var(--gold-ink) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.14em !important;
+  font-size: 0.74rem !important;
+}
+
+.hero-brand {
+  font-weight: 400 !important;
+  font-size: clamp(2.4rem, 5.6vw, 4.15rem) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -0.03em !important;
+  color: var(--navy) !important;
+}
+
+.hero-appeal-badge {
+  color: var(--mute) !important;
+  font-size: clamp(1.05rem, 1.6vw, 1.35rem) !important;
+  font-weight: 400 !important;
+}
+
+.hero-cta {
+  min-height: 46px;
+  padding: 0.7rem 1.25rem !important;
+  font-weight: 600;
+}
+
+.hero-cta--primary {
+  background: var(--navy) !important;
+  border-color: var(--navy) !important;
+}
+
+.hero-cta--ghost {
+  border-color: rgba(11, 31, 58, 0.28) !important;
+  color: var(--navy) !important;
+}
+
+.hero .carousel-container {
+  border-radius: 1.35rem !important;
+  border: 1px solid rgba(196, 163, 90, 0.45) !important;
+  box-shadow: 0 24px 48px -28px rgba(11, 31, 58, 0.45) !important;
+  background: #fff;
+}
+
+.hero .carousel-dots {
+  display: none !important;
+}
+
+.hero .carousel-slide {
+  position: absolute !important;
+  inset: 0;
+  opacity: 1 !important;
+}
+
+/* Shared section measure and rhythm */
+#about.about-panel,
+#education.education-section,
+#certifications.credentials-panel,
+#projects.selected-work,
+#notes.notes-panel {
+  padding: 4.5rem 0 4.25rem !important;
+}
+
+#about.about-panel .sw-wrap,
+#education .edu-wrap,
+#certifications.credentials-panel .sw-wrap,
+#projects.selected-work .sw-wrap,
+#notes.notes-panel .sw-wrap,
+.site-footer .sw-wrap {
+  max-width: 1120px;
+}
+
+#about.about-panel .sw-heading,
+#education .edu-heading,
+#certifications.credentials-panel .sw-heading,
+#projects.selected-work .sw-heading,
+#notes.notes-panel .sw-heading {
+  font-weight: 400 !important;
+  font-size: clamp(2.35rem, 4.4vw, 3.35rem) !important;
+  line-height: 1.05 !important;
+  letter-spacing: -0.025em;
+}
+
+#about.about-panel .sw-gold-rule,
+#education .edu-gold-rule,
+#certifications.credentials-panel .sw-gold-rule,
+#projects.selected-work .sw-gold-rule,
+#notes.notes-panel .sw-gold-rule {
+  width: 48px !important;
+  height: 2px !important;
+  margin-bottom: 1.05rem !important;
+}
+
+/* About stays navy, with the empty column used for the facts */
+#about.about-panel {
+  background: var(--navy) !important;
+}
+
+#about.about-panel .about-lead {
+  font-weight: 400;
+  font-size: clamp(1.2rem, 2vw, 1.45rem) !important;
+  line-height: 1.55 !important;
+}
+
+@media (min-width: 980px) {
+  #about.about-panel .sw-wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+    column-gap: 3.5rem;
+    align-items: start;
+  }
+
+  #about.about-panel .sw-gold-rule,
+  #about.about-panel .sw-heading,
+  #about.about-panel .about-lead,
+  #about.about-panel .about-body,
+  #about.about-panel .about-verse {
+    grid-column: 1;
+  }
+
+  #about.about-panel .about-strip {
+    grid-column: 2;
+    grid-row: 1 / span 8;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    border-top: 0 !important;
+    grid-template-columns: 1fr !important;
+    align-self: center;
+  }
+}
+
+#about.about-panel .about-strip-card {
+  border-radius: 16px !important;
+  background: rgba(16, 39, 68, 0.72) !important;
+  box-shadow: none !important;
+}
+
+#about.about-panel .about-strip-card--focus {
+  background: rgba(16, 39, 68, 0.72) !important;
+  box-shadow: inset 2px 0 0 var(--gold) !important;
+}
+
+/* Education on warm paper */
+#education.education-section {
+  --edu-gold: var(--gold-ink);
+  background: var(--paper) !important;
+}
+
+#education .edu-subhead,
+#education .edu-study-card p,
+#education .edu-course-copy {
+  color: var(--mute) !important;
+}
+
+#education .edu-study-meta,
+#education .edu-course-meta {
+  color: var(--gold-ink) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em;
+}
+
+#education .edu-study-card,
+#education .edu-course,
+.github-chart-card {
+  background: var(--paper-card) !important;
+  border-color: var(--line) !important;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+}
+
+#education .edu-course::before {
+  background: var(--gold) !important;
+}
+
+#education .edu-course-status i {
+  color: var(--gold-ink) !important;
+}
+
+.masters-card,
+.edu-bachelor-card {
+  box-shadow: none !important;
+  border-radius: 18px !important;
+}
+
+.masters-card {
+  border-width: 1px !important;
+}
+
+.masters-card::after {
+  display: none !important;
+}
+
+.masters-title {
+  font-family: "Source Serif 4", Georgia, serif !important;
+  font-weight: 400 !important;
+  text-shadow: none !important;
+  letter-spacing: -0.02em;
+}
+
+.masters-term {
+  box-shadow: none !important;
+  background: var(--cream) !important;
+  border-color: var(--gold) !important;
+}
+
+.masters-lock-icon,
+.edu-bachelor-card {
+  box-shadow: none !important;
+}
+
+.edu-bachelor-title {
+  font-weight: 400 !important;
+}
+
+#education .edu-github-strip {
+  background: var(--navy) !important;
+  border-radius: 16px !important;
+  box-shadow: none;
+}
+
+#education .edu-gh-stat strong {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 400 !important;
+}
+
+.github-chart-card img {
+  border: 0 !important;
+  filter: none;
+}
+
+/* Credentials move to paper so Work can be the dark feature */
+#certifications.credentials-panel {
+  --sw-bg: var(--paper);
+  --sw-card: var(--paper-card);
+  --sw-border: var(--line);
+  --sw-gold: var(--gold-ink);
+  --sw-muted: var(--mute);
+  --sw-text: var(--navy);
+  background: var(--paper) !important;
+  color: var(--navy) !important;
+}
+
+#certifications.credentials-panel .sw-heading {
+  color: var(--navy) !important;
+}
+
+#certifications.credentials-panel .sw-subhead {
+  color: var(--mute) !important;
+}
+
+@media (min-width: 980px) {
+  #certifications.credentials-panel .cred-groups {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+#certifications.credentials-panel .cred-group,
+#certifications.credentials-panel .cred-explainer {
+  background: var(--paper-card) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 16px !important;
+}
+
+#certifications.credentials-panel .cred-group h3,
+#certifications.credentials-panel .cred-explainer h3 {
+  color: var(--gold-ink) !important;
+  border-bottom-color: rgba(196, 163, 90, 0.45) !important;
+  font-weight: 600 !important;
+}
+
+#certifications.credentials-panel .cred-row {
+  border-top-color: var(--line) !important;
+}
+
+#certifications.credentials-panel .cred-name {
+  color: var(--navy) !important;
+}
+
+#certifications.credentials-panel .cred-issuer {
+  color: var(--mute) !important;
+}
+
+
+#certifications.credentials-panel .cred-explainer p {
+  color: #3d4d5c !important;
+}
+
+#certifications.credentials-panel .cred-explainer a,
+#certifications.credentials-panel .cred-cta {
+  color: var(--navy) !important;
+}
+
+#certifications.credentials-panel .cred-cta {
+  border-color: rgba(11, 31, 58, 0.28) !important;
+}
+
+#certifications.credentials-panel .cred-cta:hover {
+  background: rgba(11, 31, 58, 0.04) !important;
+  border-color: var(--navy) !important;
+  color: var(--navy) !important;
+}
+
+/* Selected Work remains the dark feature */
+#projects.selected-work {
+  background: var(--navy) !important;
+}
+
+#projects.selected-work .sw-card,
+#projects.selected-work .sw-more-card {
+  background: var(--navy-card) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+}
+
+#projects.selected-work .sw-card-title,
+#projects.selected-work .sw-more-heading {
+  font-weight: 400 !important;
+}
+
+#projects.selected-work .sw-meta,
+#projects.selected-work .sw-label {
+  color: var(--gold) !important;
+}
+
+#projects.selected-work .sw-cta {
+  border-color: rgba(245, 230, 184, 0.55) !important;
+  color: var(--cream) !important;
+}
+
+/* Notes return to paper */
+#notes.notes-panel {
+  --sw-bg: var(--paper);
+  --sw-card: var(--paper-card);
+  --sw-border: var(--line);
+  --sw-gold: var(--gold-ink);
+  --sw-muted: var(--mute);
+  --sw-text: var(--navy);
+  background: var(--paper) !important;
+  color: var(--navy) !important;
+}
+
+#notes.notes-panel .sw-heading {
+  color: var(--navy) !important;
+}
+
+#notes.notes-panel .sw-subhead,
+#notes.notes-panel .notes-card > p,
+#notes.notes-panel .notes-substack .notes-substack-copy {
+  color: var(--mute) !important;
+}
+
+#notes.notes-panel .notes-card,
+#notes.notes-panel .notes-substack,
+#notes.notes-panel .notes-quote {
+  background: var(--paper-card) !important;
+  border-color: var(--line) !important;
+  border-radius: 16px !important;
+}
+
+#notes.notes-panel .notes-meta {
+  color: var(--gold-ink) !important;
+  font-weight: 600 !important;
+}
+
+#notes.notes-panel .notes-card-title,
+#notes.notes-panel .notes-card h3,
+#notes.notes-panel .notes-card:hover h3 {
+  color: var(--navy) !important;
+  -webkit-text-fill-color: var(--navy) !important;
+  font-weight: 400 !important;
+}
+
+#notes.notes-panel .notes-card > p strong {
+  color: var(--navy) !important;
+}
+
+#notes.notes-panel .notes-icon {
+  background: rgba(196, 163, 90, 0.12) !important;
+  border-color: rgba(111, 86, 40, 0.35) !important;
+  color: var(--gold-ink) !important;
+  box-shadow: none !important;
+}
+
+#notes.notes-panel .sw-cta {
+  border-color: rgba(11, 31, 58, 0.28) !important;
+  color: var(--navy) !important;
+  background: transparent !important;
+}
+
+#notes.notes-panel .sw-cta:hover {
+  background: rgba(11, 31, 58, 0.04) !important;
+  border-color: var(--navy) !important;
+  color: var(--navy) !important;
+}
+
+#notes.notes-panel .notes-quote #quote-text {
+  color: var(--navy) !important;
+  font-weight: 400;
+}
+
+#notes.notes-panel .notes-quote #quote-author {
+  color: var(--gold-ink) !important;
+  font-size: 0.92rem !important;
+  font-weight: 600;
+}
+
+#notes.notes-panel .notes-quote .quote-dot {
+  background: rgba(11, 31, 58, 0.22) !important;
+}
+
+#notes.notes-panel .notes-quote .quote-dot[aria-selected="true"],
+#notes.notes-panel .notes-quote .quote-dot.active,
+#notes.notes-panel .notes-quote .quote-dot.is-active {
+  background: var(--gold) !important;
+}
+
+/* Footer stays quiet */
+.site-footer {
+  background: var(--navy-deep) !important;
+  border-top: 1px solid rgba(196, 163, 90, 0.22) !important;
+}
+
+.site-footer p {
+  text-transform: none !important;
+  letter-spacing: 0.01em !important;
+  font-weight: 400 !important;
+  color: rgba(244, 247, 251, 0.72) !important;
+}
+
+.site-footer a {
+  color: var(--cream) !important;
+}
+
+/* Back to top: keep it off the reading column on small screens */
+@media (max-width: 768px) {
+  .back-to-top {
+    display: none !important;
+  }
+
+  #about.about-panel,
+  #education.education-section,
+  #certifications.credentials-panel,
+  #projects.selected-work,
+  #notes.notes-panel {
+    padding: 3.25rem 0 3rem !important;
+  }
+
+  .hero-brand {
+    font-size: clamp(1.7rem, 7vw, 2.15rem) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .masters-card,
+  .masters-card:hover {
+    transform: none !important;
+  }
+}
