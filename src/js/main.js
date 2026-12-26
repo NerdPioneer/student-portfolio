@@ -256,6 +256,10 @@ function initCarousel() {
     
     // Initialize first slide
     updateCarousel();
+
+    if (slidesCount < 2) {
+        return;
+    }
     
     // Add dot click events
     dots.forEach((dot, index) => {

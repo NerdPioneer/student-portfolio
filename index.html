@@ -279,7 +279,7 @@
     <!-- Preload critical resources -->
     <link rel="preload" href="./dist/styles.css" as="style">
     <link rel="preload" href="./src/js/main.js" as="script">
-    <link rel="preload" href="./public/images/profile_1.webp" as="image" type="image/webp">
+    <link rel="preload" href="./public/images/profile_4.webp" as="image" type="image/webp">
     
     <!-- Critical CSS -->
     <style>
@@ -306,7 +306,7 @@
         body{
             font-family: Montserrat, "Segoe UI", sans-serif;
             margin:0;
-            background:#FFFFFF;
+            background:#F7F4EF;
             color:#0B1F3A;
             -webkit-font-smoothing:antialiased;
             -moz-osx-font-smoothing:grayscale;
@@ -365,7 +365,7 @@
             align-items:center;
             -webkit-align-items:center;
             -moz-align-items:center;
-            background:#FFFFFF;
+            background:#F7F4EF;
             /* Clear fixed navbar; mobile media queries refine this further */
             padding-top:6rem;
         }
@@ -3540,10 +3540,12 @@
         }
     </style>
     
+    <link rel="stylesheet" href="./src/design.css">
+
     <!-- Umami Analytics - Privacy-first analytics -->
     <script defer src="https://cloud.umami.is/script.js" data-website-id="8b3ba511-c136-4ad6-a865-e52377204787"></script>
 </head>
-<body class="bg-gray-50 font-sans">
+<body class="font-sans">
     <!-- Loading Overlay -->
     <div class="loading-overlay loading-hidden" id="loading-overlay">
         <div class="flex flex-col items-center">
@@ -3559,18 +3561,19 @@
         <div class="container mx-auto px-4 lg:px-6">
             <div class="flex justify-between items-center py-3.5">
                 <div class="nav-brand">
-                    <a href="#home" class="nav-brand-link" aria-label="NerdPioneer — back to top">
-                        <i class="fas fa-brain" aria-hidden="true"></i>
+                    <a href="#home" class="nav-brand-link" aria-label="Ezekiel A. Obeisun Jr. — back to top">
+                        <span class="nav-monogram" aria-hidden="true">EO</span>
+                        <span class="nav-wordmark">Ezekiel Obeisun</span>
                     </a>
                 </div>
                 
                 <!-- Desktop Menu -->
                 <ul class="hidden lg:flex items-center gap-1 nav-links">
                     <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#projects" class="nav-link">Work</a></li>
-                    <li><a href="#notes" class="nav-link">Notes</a></li>
                     <li><a href="#education" class="nav-link">Education</a></li>
                     <li><a href="#certifications" class="nav-link">Credentials</a></li>
+                    <li><a href="#projects" class="nav-link">Work</a></li>
+                    <li><a href="#notes" class="nav-link">Notes</a></li>
                 </ul>
 
                 <!-- Desktop LinkedIn CTA -->
@@ -3594,10 +3597,10 @@
                 <div class="border-t border-white/10 pt-3 pb-4">
                     <ul class="flex flex-col space-y-1">
                         <li><a href="#about" class="nav-link block">About</a></li>
-                        <li><a href="#projects" class="nav-link block">Work</a></li>
-                        <li><a href="#notes" class="nav-link block">Notes</a></li>
                         <li><a href="#education" class="nav-link block">Education</a></li>
                         <li><a href="#certifications" class="nav-link block">Credentials</a></li>
+                        <li><a href="#projects" class="nav-link block">Work</a></li>
+                        <li><a href="#notes" class="nav-link block">Notes</a></li>
                         <li class="pt-2">
                             <a href="https://www.linkedin.com/in/ezekielobeisun/" target="_blank" rel="noopener noreferrer"
                                class="nav-cta nav-cta--mobile block text-center">
@@ -3613,16 +3616,6 @@
     <main id="main-content">
     <!-- Hero Section -->
     <section id="home" class="hero min-h-[100dvh] md:min-h-screen flex relative overflow-hidden" role="banner">
-        <!-- Sparse atmosphere icons -->
-        <div class="floating-icons absolute inset-0 z-0 pointer-events-none" aria-hidden="true">
-            <div class="floating-icon absolute" style="top: 18%; left: 8%; animation-delay: 0s;"><i class="fas fa-shield-alt text-xl md:text-2xl"></i></div>
-            <div class="floating-icon absolute" style="top: 28%; right: 12%; animation-delay: 2s;"><i class="fab fa-aws text-2xl md:text-3xl"></i></div>
-            <div class="floating-icon absolute" style="top: 72%; left: 10%; animation-delay: 4s;"><i class="fas fa-cloud text-lg md:text-xl"></i></div>
-            <div class="floating-icon absolute" style="top: 78%; right: 18%; animation-delay: 1.5s;"><i class="fas fa-lock text-lg md:text-xl"></i></div>
-            <div class="floating-icon absolute" style="top: 14%; right: 38%; animation-delay: 3s;"><i class="fas fa-network-wired text-lg md:text-xl"></i></div>
-            <div class="floating-icon absolute" style="top: 62%; left: 42%; animation-delay: 5s;"><i class="fas fa-terminal text-lg md:text-xl"></i></div>
-        </div>
-
         <!-- Hero Content -->
         <div class="container mx-auto px-4 md:px-6 relative z-20">
             <div class="hero-grid grid lg:grid-cols-2 gap-5 lg:gap-12 items-center lg:min-h-[70vh]">
@@ -3649,39 +3642,10 @@
                                 <div class="carousel-slides relative w-full h-full">
                                     <div class="carousel-slide active absolute inset-0 w-full h-full">
                                         <picture>
-                                            <source srcset="./public/images/profile_1.webp" type="image/webp">
-                                            <img src="./public/images/profile_1.jpg" alt="Ezekiel A. Obeisun Jr - Profile Photo 1" class="w-full h-full object-cover bg-white" width="600" height="800" loading="eager" fetchpriority="high">
-                                        </picture>
-                                        <div class="absolute inset-0 bg-gradient-to-t from-[#0B1F3A]/18 to-transparent"></div>
-                                    </div>
-                                    <div class="carousel-slide absolute inset-0 w-full h-full opacity-0">
-                                        <picture>
-                                            <source srcset="./public/images/profile_2.webp" type="image/webp">
-                                            <img src="./public/images/profile_2.jpg" alt="Ezekiel A. Obeisun Jr - Profile Photo 2" class="w-full h-full object-cover bg-white" width="600" height="800" loading="lazy">
-                                        </picture>
-                                        <div class="absolute inset-0 bg-gradient-to-t from-[#0B1F3A]/18 to-transparent"></div>
-                                    </div>
-                                    <div class="carousel-slide absolute inset-0 w-full h-full opacity-0">
-                                        <picture>
-                                            <source srcset="./public/images/profile_3.webp" type="image/webp">
-                                            <img src="./public/images/profile_3.jpg" alt="Ezekiel A. Obeisun Jr - Profile Photo 3" class="w-full h-full object-cover bg-white" width="600" height="800" loading="lazy">
-                                        </picture>
-                                        <div class="absolute inset-0 bg-gradient-to-t from-[#0B1F3A]/18 to-transparent"></div>
-                                    </div>
-                                    <div class="carousel-slide absolute inset-0 w-full h-full opacity-0">
-                                        <picture>
                                             <source srcset="./public/images/profile_4.webp" type="image/webp">
-                                            <img src="./public/images/profile_4.jpg" alt="Ezekiel A. Obeisun Jr - Profile Photo 4" class="w-full h-full object-cover bg-white" width="600" height="800" loading="lazy">
+                                            <img src="./public/images/profile_4.jpg" alt="Ezekiel A. Obeisun Jr." class="w-full h-full object-cover bg-white" width="600" height="800" loading="eager" fetchpriority="high">
                                         </picture>
-                                        <div class="absolute inset-0 bg-gradient-to-t from-[#0B1F3A]/18 to-transparent"></div>
                                     </div>
-                                </div>
-                                
-                                <div class="carousel-dots absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2 z-10">
-                                    <button class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/85 hover:bg-white transition-all duration-300 active shadow-sm" data-slide="0" aria-label="View profile photo 1"></button>
-                                    <button class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/85 hover:bg-white transition-all duration-300 shadow-sm" data-slide="1" aria-label="View profile photo 2"></button>
-                                    <button class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/85 hover:bg-white transition-all duration-300 shadow-sm" data-slide="2" aria-label="View profile photo 3"></button>
-                                    <button class="carousel-dot w-2.5 h-2.5 rounded-full bg-white/85 hover:bg-white transition-all duration-300 shadow-sm" data-slide="3" aria-label="View profile photo 4"></button>
                                 </div>
                             </div>
                         </div>
@@ -3869,7 +3833,7 @@
            </div>
 
            <div class="github-chart-card" role="region" aria-label="GitHub contribution activity chart">
-               <img src="https://ghchart.rshah.org/NerdPioneer"
+               <img src="https://ghchart.rshah.org/0B1F3A/NerdPioneer"
                     alt="GitHub contribution chart for NerdPioneer"
                     loading="lazy"
                     decoding="async"
@@ -3901,9 +3865,9 @@
                 </div>
                 <div class="cred-group">
                     <h3>Cloud</h3>
-                    <div class="cred-row"><span class="cred-name">Security – Specialty</span><span class="cred-issuer">Amazon Web Services</span></div>
-                    <div class="cred-row"><span class="cred-name">SysOps Administrator</span><span class="cred-issuer">Amazon Web Services</span></div>
-                    <div class="cred-row"><span class="cred-name">Developer – Associate</span><span class="cred-issuer">Amazon Web Services</span></div>
+                    <div class="cred-row"><span class="cred-name">Security – Specialty</span><span class="cred-issuer">AWS</span></div>
+                    <div class="cred-row"><span class="cred-name">SysOps Administrator</span><span class="cred-issuer">AWS</span></div>
+                    <div class="cred-row"><span class="cred-name">Developer – Associate</span><span class="cred-issuer">AWS</span></div>
                     <div class="cred-row"><span class="cred-name">Cloud+</span><span class="cred-issuer">CompTIA</span></div>
                 </div>
                 <div class="cred-group">
