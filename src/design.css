@@ -192,13 +192,44 @@ body.bg-gray-50 {
 }
 
 .hero .carousel-dots {
-  display: none !important;
+  display: flex !important;
+  gap: 0.45rem;
+  left: 50% !important;
+  bottom: 0.9rem !important;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.hero .carousel-dot {
+  width: 0.55rem !important;
+  height: 0.55rem !important;
+  background: rgba(255, 255, 255, 0.55) !important;
+  border: 1px solid rgba(11, 31, 58, 0.28);
+  box-shadow: none !important;
+}
+
+.hero .carousel-dot.active,
+.hero .carousel-dot:hover {
+  background: var(--gold) !important;
+  border-color: rgba(11, 31, 58, 0.2);
 }
 
 .hero .carousel-slide {
   position: absolute !important;
   inset: 0;
+  opacity: 0 !important;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.hero .carousel-slide.active {
   opacity: 1 !important;
+  z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero .carousel-slide {
+    transition: none !important;
+  }
 }
 
 /* Shared section measure and rhythm */
