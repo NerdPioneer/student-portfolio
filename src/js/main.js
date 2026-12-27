@@ -116,10 +116,20 @@ function initNavbar() {
 
     // Tighten the bar chrome once the page is scrolled past the hero fold
     if (desktopNav) {
+        let navFrame = null;
         const syncNavScrollState = () => {
-            desktopNav.classList.toggle('is-scrolled', window.scrollY > 16);
+            navFrame = null;
+            const y = window.scrollY || 0;
+            const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = scrollable > 0 ? Math.min(1, Math.max(0, y / scrollable)) : 0;
+            desktopNav.classList.toggle('is-scrolled', y > 16);
+            desktopNav.style.setProperty('--nav-progress', progress.toFixed(4));
         };
-        window.addEventListener('scroll', syncNavScrollState, { passive: true });
+        const queueNavScrollState = () => {
+            if (navFrame === null) navFrame = requestAnimationFrame(syncNavScrollState);
+        };
+        window.addEventListener('scroll', queueNavScrollState, { passive: true });
+        window.addEventListener('resize', queueNavScrollState, { passive: true });
         syncNavScrollState();
     }
 
