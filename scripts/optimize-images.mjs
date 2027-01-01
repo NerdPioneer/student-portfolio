@@ -30,11 +30,8 @@ for (const file of files) {
   console.log(`  ${file} (${kb(s1.size)}) -> ${out.split(/[\\/]/).pop()} (${kb(s2.size)})`);
 }
 
-const ogSrc = join(IMG_DIR, 'profile_1.jpg');
+// The share card is a designed 1200x630 asset, not a crop of a profile photo.
+// Leave public/images/og-card.jpg in place so a profile refresh cannot overwrite it.
 const ogOut = join(IMG_DIR, 'og-card.jpg');
-await sharp(ogSrc)
-  .resize(OG_W, OG_H, { fit: 'cover', position: 'attention' })
-  .jpeg({ quality: 82, progressive: true, mozjpeg: true })
-  .toFile(ogOut);
 const ogStat = await stat(ogOut);
-console.log(`OG card: profile_1.jpg -> og-card.jpg (${OG_W}x${OG_H}, ${kb(ogStat.size)})`);
+console.log(`OG card kept as designed asset (${OG_W}x${OG_H}, ${kb(ogStat.size)})`);
