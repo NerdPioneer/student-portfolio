@@ -395,6 +395,14 @@ function initSmoothScrolling() {
                     navMenu.style.maxHeight = '0px';
                     navMenu.style.opacity = '0';
                     navMenu.style.transform = 'translateY(-10px)';
+
+                    const navToggle = document.querySelector('.nav-toggle');
+                    if (navToggle) navToggle.setAttribute('aria-expanded', 'false');
+                    document.querySelectorAll('.hamburger-line').forEach((line) => {
+                        line.style.transition = 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)';
+                        line.style.transform = '';
+                        line.style.opacity = '';
+                    });
                     
                     unlockBodyScroll();
 

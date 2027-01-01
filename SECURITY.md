@@ -11,7 +11,7 @@ This portfolio is a static GitHub Pages site. Most hardening happens in the repo
 - No contact forms or server endpoints (low injection surface)
 - `/.well-known/security.txt` for vulnerability contact discovery
 - Privacy page documenting Umami analytics
-- Domain-aligned `robots.txt` / `sitemap.xml` (canonical host: `1percentnerd.com`)
+- Domain-aligned `robots.txt` / `sitemap.xml` (canonical host: `www.1percentnerd.com`)
 - AI training crawler disallows in `robots.txt`
 
 ## DNS records to add yourself (or via Grokbot)
